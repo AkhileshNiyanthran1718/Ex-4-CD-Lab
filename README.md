@@ -65,7 +65,7 @@ main()
 # Output
 
 
-<img width="584" height="331" alt="Screenshot 2026-12-08 130534" src="https://github.com/user-attachments/assets/88dabaf6-9dca-48de-b2d1-4725f8e1326e" />
+<img width="599" height="354" alt="Screenshot 2026-12-08 131509" src="https://github.com/user-attachments/assets/c8cb04ab-5eb4-4577-bcb4-a75bd8f6b1d5" />
 
 
 # Result
