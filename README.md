@@ -14,8 +14,10 @@ To write a YACC program to recognize a valid variable which starts with a letter
 7.	Compile these with the C compiler as gcc lex.yy.c y.tab.c
 8.	Enter a statement as input and the valid variables are identified as output.
 # PROGRAM
+### exp4_0006.l
+
 ```
-### exp4_0397.l
+
 
 %{
 /* This LEX program returns the tokens for the Expression */
